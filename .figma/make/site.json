@@ -1,0 +1,10 @@
+{
+  "description": "A playful romantic proposal experience guides someone special through a photo collage, interactive date question, and magical celebration with music.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
