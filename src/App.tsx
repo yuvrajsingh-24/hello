@@ -200,6 +200,19 @@ export default function App() {
                       </h2>
                       <p>You, me, and a memory we’ll never forget.</p>
                     </div>
+                    <div className="proposal-dialogue">
+                      <div className="board-pin pin-left" />
+                      <div className="board-pin pin-right" />
+                      <span className="board-kicker">
+                        <Sparkles size={11} /> A LITTLE NOTE FROM MY HEART
+                      </span>
+                      <p>
+                        Every moment with you feels like my favourite daydream — your smile, your
+                        eyes, and the warmth you bring into my world. So here I am, heart in my
+                        hands, hoping you’ll make me the luckiest person today.
+                      </p>
+                      <span className="board-scribble">pretty please? 🥺✨</span>
+                    </div>
                     <ChoiceButtons proposal onYes={() => navigate(3)} />
                   </div>
                 </div>
